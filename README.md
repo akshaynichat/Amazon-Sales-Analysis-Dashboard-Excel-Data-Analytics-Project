@@ -1,4 +1,4 @@
-# Amazon-Sales-Analysis-Dashboard-Excel-Data-Analytics-Project
+# Amazon-Sales-Analysis-Dashboard-Excel & VBA Data-Analytics-Project
 <img width="1300" height="797" alt="Amazon Sales Analysis Dashboard Image" src="https://github.com/user-attachments/assets/2ecb0879-5dcd-439c-a5db-4272b90518fa" />
 
 # 🛒 Amazon Sales Analysis Dashboard | Excel & VBA Project
