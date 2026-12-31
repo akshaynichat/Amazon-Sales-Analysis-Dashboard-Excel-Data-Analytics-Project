@@ -88,13 +88,6 @@ VBA (Visual Basic for Applications) was incorporated into the project to support
 - Improved Workbook Functionality
 - Enhanced Dashboard User Experience
 
-## 🖼️ Dashboard Preview
-
-
-
-
-*Interactive Amazon Sales Analysis Dashboard developed using Microsoft Excel and VBA.*
-
 ## 💡 Business Insights & Recommendations
 
 The dashboard helps identify:
